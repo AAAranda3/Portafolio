@@ -1,53 +1,38 @@
-# Next.js & NextUI Template
+# Portfolio — Arnau Álvarez
 
-This is a template for creating applications using Next.js 14 (app directory) and NextUI (v2).
+First version of my personal portfolio: about me, experience timeline, skills and projects, with light/dark themes and a generative background.
 
-[Try it on CodeSandbox](https://githubbox.com/nextui-org/next-app-template)
+> Superseded by the current site at [arnaualvarez.dev](https://www.arnaualvarez.dev).
 
-## Technologies Used
+![Next.js](https://img.shields.io/badge/Next.js_14-000?logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) ![NextUI](https://img.shields.io/badge/NextUI-000) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06b6d4?logo=tailwindcss&logoColor=white)
 
-- [Next.js 14](https://nextjs.org/docs/getting-started)
-- [NextUI v2](https://nextui.org/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [Tailwind Variants](https://tailwind-variants.org)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Framer Motion](https://www.framer.com/motion/)
-- [next-themes](https://github.com/pacocoursey/next-themes)
+## Features
 
-## How to Use
+- Pages: home, about me, experience (timeline), skills and projects
+- Light/dark mode with `next-themes`
+- Animated sections with Framer Motion
+- Generative background using simplex noise
+- Responsive navbar and reusable UI primitives
 
-### Use the template with create-next-app
+## Tech stack
 
-To create a new project based on this template using `create-next-app`, run the following command:
+Next.js 14 (App Router) · React · TypeScript · NextUI v2 · Tailwind CSS · Tailwind Variants · Framer Motion · Tabler Icons
 
-```bash
-npx create-next-app -e https://github.com/nextui-org/next-app-template
-```
-
-### Install dependencies
-
-You can use one of them `npm`, `yarn`, `pnpm`, `bun`, Example using `npm`:
+## Getting started
 
 ```bash
+git clone https://github.com/AAAranda3/Portafolio.git
+cd Portafolio
 npm install
-```
-
-### Run the development server
-
-```bash
 npm run dev
 ```
 
-### Setup pnpm (optional)
-
-If you are using `pnpm`, you need to add the following code to your `.npmrc` file:
-
-```bash
-public-hoist-pattern[]=*@nextui-org/*
+```
+app/          # Routes: about, aboutme, experience, projects, skills
+components/   # Navbar, timeline, skill items, dividers, theme switch
+config/       # Site metadata and fonts
 ```
 
-After modifying the `.npmrc` file, you need to run `pnpm install` again to ensure that the dependencies are installed correctly.
+---
 
-## License
-
-Licensed under the [MIT license](https://github.com/nextui-org/next-app-template/blob/main/LICENSE).
+Licensed under the MIT License.
